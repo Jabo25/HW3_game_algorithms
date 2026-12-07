@@ -59,5 +59,8 @@ public class MapObject : MonoBehaviour
         //   linkedMiniMapEntity.rotateWithObject
         //   mapCamera.WorldToScreenPoint
 
+		//   makes icons visible for any object that has the MiniMapComponent.cs component on the mini map
+		Vector3 mapPos = mapCamera.WorldToViewportPoint(owner.transform.position);
+		sprRect.anchoredPosition = new Vector2((mapPos.x - 0.5f) * rt.rect.width, (mapPos.y - 0.5f) * rt.rect.height);
 	}
 }
