@@ -17,7 +17,7 @@ Joshua Jacobs added the CatmullRom spline NPCcar to the code. This covers Requir
 Getting this to work and steer was confusing since and required me to add breaking on negative slopes and breaking when the car turned its wheels more than ten degrees. Every 10 degrees of turn, more breaking and an acceleration value were required. 
 
 Functions in this code:
-Awake(): gets the Rigidbody which is used to get the cars speed. 
+Awake(): gets the Rigidbody which is used to get the cars speed.
 getWaypoints(): This takes the waypoints added to the map off of a list. It takes them from the hierarchy. 
 getLength(): gets the length of the spline segment. 
 getU(): Finds the closest position along the spline to the car in the desired direction and returns the corresponding U value. 
