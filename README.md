@@ -17,14 +17,26 @@ Joshua Jacobs added the CatmullRom spline NPCcar to the code. This covers Requir
 Getting this to work and steer was confusing since and required me to add breaking on negative slopes and breaking when the car turned its wheels more than ten degrees. Every 10 degrees of turn, more breaking and an acceleration value were required. 
 
 Functions in this code:
+
 Awake(): gets the Rigidbody which is used to get the cars speed.
+
 getWaypoints(): This takes the waypoints added to the map off of a list. It takes them from the hierarchy. 
+
 getLength(): gets the length of the spline segment. 
+
 getU(): Finds the closest position along the spline to the car in the desired direction and returns the corresponding U value. 
+
 GetLookAheadPoint(): Gets a target point ahead of the car along the spline based on the look-ahead distance.
+
 CalculateMoveInput(): this calculates the move input, and if the car is on a negative slope, it sets move direction to negative. 
+
 calculateSteerInput(): calculates steer input by using the cosine cross product dot product formula which I accomplish through signedAngle. 
+
 calculateBrakeInput(): Breaks if speed is too high. 
+
 EvalSpline(): this was taken from one of the previous activities that were done in class. 
-SetInputs(): It retrieves waypoints by calling GetU and then passes those waypoints through CalculateMoveInput(), calculateSteerInput(), and calculateBrakeInput() to find the break and steering inputs. 
+
+SetInputs(): It retrieves waypoints by calling GetU and then passes those waypoints through CalculateMoveInput(), calculateSteerInput(), and 
+
+calculateBrakeInput() to find the break and steering inputs. 
 
