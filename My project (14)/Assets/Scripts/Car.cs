@@ -51,8 +51,8 @@ public abstract class Car : MonoBehaviour
         wheelColliderLeftFront.motorTorque = moveInput * motorTorque;
         wheelColliderRightFront.motorTorque = moveInput * motorTorque;
         currentBreakForce = brakeInput ? breakForce : 0f;
-        if (brakeInput)
-            Debug.Log("Brake applied at " + breakForce + " Newton Meters");
+        // if (brakeInput)
+        //     Debug.Log("Brake applied at " + breakForce + " Newton Meters");
 
         ApplyBreaking();
     }
